@@ -1,0 +1,9 @@
+body{
+    background-color: rgb(224, 183, 227);
+    align-self: start;
+    
+}
+button{
+    background-color: rgb(199, 185, 230);
+    animation:ease-in-out;
+}
